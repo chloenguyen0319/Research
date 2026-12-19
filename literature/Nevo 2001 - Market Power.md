@@ -1,6 +1,6 @@
 ---
-pass:
-next_step:
+pass: "Pass 1"
+next_step: "Compare the three pricing scenarios in Table VIII with the accounting margin benchmarks."
 ---
 
 # Measuring Market Power in the Ready-to-Eat Cereal Industry
@@ -9,11 +9,19 @@ next_step:
 
 ## What did the authors want to find out?
 
+Could brand differentiation and ownership of multiple cereal brands explain high price-cost margins?
+
 ## How did they study it?
+
+Nevo estimates how cereal shoppers substitute across brands using supermarket scanner data. He compares the margins implied by different pricing models with accounting benchmarks.
 
 ## What did they find?
 
+The benchmarks are consistent with manufacturers independently setting prices for their own brand portfolios. Joint profit maximization across the 25 brands predicts substantially higher margins (Table VIII). The benchmarks are approximate, and narrower coordination remains possible.
+
 ## What could I use in my research?
+
+How much pricing power comes from shoppers switching to another brand owned by the same firm? [Gauri et al. (2008)](Gauri%20et%20al%202008%20-%20Price%20Search.md) adds two other responses to consider: changing stores and changing when to buy.
 
 ## What am I still unsure about?
 

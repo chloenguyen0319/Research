@@ -1,8 +1,8 @@
 # Reading list
 
-Open **Review** for your notes and the local PDF. The article title links to JSTOR.
+Open the local PDF or your review in the last column. The article title links to JSTOR.
 
-| Authors | Article | Journal | My notes |
+| Authors | Article | Journal | In the vault |
 | --- | --- | --- | --- |
 | Sudhir (2001) | [Structural Analysis of Manufacturer Pricing in the Presence of a Strategic Retailer](https://www.jstor.org/stable/3181611) | *Marketing Science* 20(3), 244–264 | [Review](Sudhir%202001%20-%20Manufacturer%20Pricing.md) |
 | Sudhir (2001) | [Competitive Pricing Behavior in the Auto Market: A Structural Analysis](https://www.jstor.org/stable/193221) | *Marketing Science* 20(1), 42–60 | [Review](Sudhir%202001%20-%20Auto%20Pricing.md) |

@@ -1,21 +1,28 @@
 # Organizing my research notes
 
-I read the papers and write my own reviews. Help me organize my rough notes in plain language. Leave review sections empty until I supply the content.
+I read papers and sometimes ask Codex to do a reading pass. Help me organize my rough notes and summarize assigned passes in plain language. Fill review sections when I supply content or ask Codex for a reading pass.
 
-## When I send notes
+Keep reviews, tracker entries, weekly reports and replies short, clear and easy to skim. Lead with the main takeaway, keep one concrete next step per paper, and link to the review for details instead of repeating them. Preserve earlier notes, important caveats and source links.
 
-1. Work in the Research-1 vault. Find the paper in `literature/README.md` and check existing notes by title, author and year. If the paper is ambiguous, ask which one I mean. Sudhir has two papers from 2001.
-2. Keep one review per paper. Update it in place, preserving earlier observations, my wording, questions, links and properties. For a new paper, copy `templates/paper.md` into `literature/` using a name like `Author Year - Short Topic.md`. Link to the matching local PDF when available and add a verified source link if known.
-3. Maintain one row per paper in `literature/README.md` with a link to the review. Keep review text and progress in the paper note only. Use relative Markdown links with spaces encoded as `%20`. Keep other kinds of notes outside `literature/`.
-4. Place my notes under the matching headings. Separate what the authors reported from my interpretation. Keep uncertainty and disagreements visible. Add a page or figure number only when supplied or verified.
-5. Check the affected links, the paper's entry in the reading list and the tracker properties. Briefly tell me which notes changed and what remains open.
+## Reviews
+
+1. Find the paper in `literature/README.md` by title, author and year. Ask if the paper is ambiguous. Sudhir has two papers from 2001.
+2. Keep one review per paper. Preserve my wording, earlier observations, questions, links and properties. For a new review, use `templates/paper.md` and name it `Author Year - Short Topic.md`. Link the local PDF and a verified source when available.
+3. Keep one reading-list row per paper. Link it to the review or, if there is no review, to the local PDF. Use relative Markdown links with spaces encoded as `%20`. Keep review text and paper progress in the paper note, and other notes outside `literature/`.
+4. Place notes under the matching headings. Distinguish findings from interpretation, preserve uncertainty, and use page or figure numbers only when supplied or verified.
+5. Check the links, reading-list entry and tracker fields. Briefly report changes and open questions.
+
+## After a research discussion
+
+- Record new feedback, questions, ideas, concepts and progress in the relevant notes. Label Codex feedback and keep suggestions tentative until I choose them.
+- Update weekly progress, the project README and the reading tracker when the discussion adds material that belongs there. Link to the detailed notes when useful.
 
 ## Reading tracker
 
-The table in `Start Here.md` reads two properties from the single YAML block at the top of each paper note. Leave unknown values blank. Preserve an existing value when I give no update.
+The table in `Start Here.md` reads two properties from the single YAML block at the top of each paper note. It tracks reading done by me or by Codex. After finishing an assigned pass, Codex updates the review and both tracker properties. Leave unknown values blank.
 
-- `pass` records the last pass I explicitly finished, from "Pass 1" to "Pass 4". Starting a pass does not complete it. Never infer progress from the length of my notes or move a pass backward unless I correct it.
-- `next_step` records one action I chose. Keep other tasks in the note. Clear it if I say the task is finished and give no replacement.
+- `pass` records the highest documented pass completed by either of us, from "Pass 1" to "Pass 4". Starting a pass does not complete it. Never infer progress from the length of my notes or move a pass backward unless I correct it.
+- `next_step` records one concrete follow-up for the paper. Preserve an open action I chose unless I ask to change it. If there is no open action after an assigned pass, Codex can enter a follow-up based on the review. Keep other ideas in the note. Clear the action when it is finished and there is no replacement.
 
 ## Concepts and questions
 
@@ -25,6 +32,6 @@ Record unfamiliar terms I mention under my open questions. Reuse a matching note
 
 - Organize only what I provide unless I ask for research, feedback or explanations. Never invent findings, references, page numbers, dates or progress.
 - My confusion is an open question. A research gap or claim of novelty needs evidence from the literature.
-- Label Codex suggestions separately. Flag possible mistakes for discussion and preserve my interpretation.
+- Flag possible mistakes for discussion and preserve my interpretation.
 - For a weekly update, use `templates/weekly.md` and update the same `progress/YYYY-MM-DD.md` for that Monday. Include only documented work as completed. Keep plans separate and update the project README's latest progress and next steps.
 - Keep the structure simple. Leave unrelated files, PDFs, private material and Obsidian settings alone. Ask before deleting, publishing or pushing to GitHub.
