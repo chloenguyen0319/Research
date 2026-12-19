@@ -1,0 +1,30 @@
+# Only include the project guides and Markdown notes in these folders.
+# This keeps PDFs, datasets, keys, .env files and local folders out of Git.
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/Start Here.md
+!/concepts/
+!/concepts/*.md
+!/literature/
+!/ideas/
+!/progress/
+!/meetings/
+!/templates/
+!/literature/*.md
+!/ideas/*.md
+!/progress/*.md
+!/meetings/*.md
+!/templates/*.md
+
+# Keep local article copies out of Git.
+*.[pP][dD][fF]
+
+# Even Markdown can be private. Keep confidential material outside this repo.
+.*
+!/.gitignore
+*.private.md
+private-*.md
+*credentials*.md
+*secrets*.md
