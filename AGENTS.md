@@ -7,7 +7,7 @@ Keep reviews, tracker entries, weekly reports and replies short, clear and easy 
 ## Reviews
 
 1. Find the paper in `literature/README.md` by title, author and year. Ask if the paper is ambiguous. Sudhir has two papers from 2001.
-2. Keep one review per paper. Preserve my wording, earlier observations, questions, links and properties. For a new review, use `templates/paper.md` and name it `Author Year - Short Topic.md`. Link the local PDF and a verified source when available.
+2. Keep one review per paper. Preserve my wording, earlier observations, questions, links and properties. For a new review, use `templates/paper.md` and name it `Author Year - Short Topic.md`. Give the local PDF the same name with a `.pdf` extension. Update links when renaming and add a verified source link when available.
 3. Keep one reading-list row per paper. Link it to the review or, if there is no review, to the local PDF. Use relative Markdown links with spaces encoded as `%20`. Keep review text and paper progress in the paper note, and other notes outside `literature/`.
 4. Place notes under the matching headings. Distinguish findings from interpretation, preserve uncertainty, and use page or figure numbers only when supplied or verified.
 5. Check the links, reading-list entry and tracker fields. Briefly report changes and open questions.
@@ -34,4 +34,4 @@ Record unfamiliar terms I mention under my open questions. Reuse a matching note
 - My confusion is an open question. A research gap or claim of novelty needs evidence from the literature.
 - Flag possible mistakes for discussion and preserve my interpretation.
 - For a weekly update, use `templates/weekly.md` and update the same `progress/YYYY-MM-DD.md` for that Monday. Include only documented work as completed. Keep plans separate and update the project README's latest progress and next steps.
-- Keep the structure simple. Leave unrelated files, PDFs, private material and Obsidian settings alone. Ask before deleting, publishing or pushing to GitHub.
+- Keep the structure simple. Preserve PDF contents and leave unrelated files, private material and Obsidian settings alone. Ask before deleting, publishing or pushing to GitHub.

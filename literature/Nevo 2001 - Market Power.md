@@ -5,7 +5,7 @@ next_step: "Compare the three pricing scenarios in Table VIII with the accountin
 
 # Measuring Market Power in the Ready-to-Eat Cereal Industry
 
-[Local PDF](Nevo-MeasuringMarketPower-2001.pdf) · [JSTOR](https://www.jstor.org/stable/2692234) · [Reading list](README.md)
+[Local PDF](Nevo%202001%20-%20Market%20Power.pdf) · [JSTOR](https://www.jstor.org/stable/2692234) · [Reading list](README.md)
 
 ## What did the authors want to find out?
 

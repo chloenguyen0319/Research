@@ -5,7 +5,7 @@ next_step: "Compare the pricing estimates and uncertainty across car segments in
 
 # Competitive Pricing Behavior in the Auto Market: A Structural Analysis
 
-[Local PDF](Sudhir-CompetitivePricingBehavior-2001.pdf) · [JSTOR](https://www.jstor.org/stable/193221) · [Reading list](README.md)
+[Local PDF](Sudhir%202001%20-%20Auto%20Pricing.pdf) · [JSTOR](https://www.jstor.org/stable/193221) · [Reading list](README.md)
 
 ## What did the authors want to find out?
 

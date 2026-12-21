@@ -6,7 +6,7 @@ My research interests include game theory, competitive pricing, customer relatio
 
 ## Latest progress
 
-Five Pass 1 reviews are ready to skim. Each paper has one follow-up in [Start Here](Start%20Here.md). [Week of December 14, 2026](progress/2026-12-14.md)
+Ten Pass 1 reviews are ready to skim. Each paper has one follow-up in [Start Here](Start%20Here.md). [Week of December 14, 2026](progress/2026-12-14.md)
 
 ## Weekly routine
 

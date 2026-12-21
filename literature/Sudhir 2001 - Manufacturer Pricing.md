@@ -5,7 +5,7 @@ next_step: "Trace the wholesale and shelf-pricing decisions in Figure 1 and the 
 
 # Structural Analysis of Manufacturer Pricing in the Presence of a Strategic Retailer
 
-[Local PDF](Sudhir-StructuralAnalysisManufacturer-2001.pdf) · [JSTOR](https://www.jstor.org/stable/3181611) · [Reading list](README.md)
+[Local PDF](Sudhir%202001%20-%20Manufacturer%20Pricing.pdf) · [JSTOR](https://www.jstor.org/stable/3181611) · [Reading list](README.md)
 
 ## What did the authors want to find out?
 

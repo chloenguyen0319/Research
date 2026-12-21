@@ -5,7 +5,7 @@ next_step: "Compare predicted price increases and offsetting cost savings for th
 
 # Mergers with Differentiated Products: The Case of the Ready-to-Eat Cereal Industry
 
-[Local PDF](Nevo-MergersDifferentiatedProducts-2000.pdf) · [JSTOR](https://www.jstor.org/stable/2600994) · [Reading list](README.md)
+[Local PDF](Nevo%202000%20-%20Mergers.pdf) · [JSTOR](https://www.jstor.org/stable/2600994) · [Reading list](README.md)
 
 ## What did the authors want to find out?
 

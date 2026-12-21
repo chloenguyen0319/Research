@@ -5,7 +5,7 @@ next_step: "Check the savings and profit comparisons in Tables 4 and 6."
 
 # The Temporal and Spatial Dimensions of Price Search: Insights from Matching Household Survey and Purchase Data
 
-[Local PDF](Gauri-TemporalSpatialDimensions-2008.pdf) · [JSTOR](https://www.jstor.org/stable/30164033) · [Reading list](README.md)
+[Local PDF](Gauri%20et%20al%202008%20-%20Price%20Search.pdf) · [JSTOR](https://www.jstor.org/stable/30164033) · [Reading list](README.md)
 
 ## Pass 1 at a glance
 
