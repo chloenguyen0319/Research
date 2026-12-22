@@ -7,6 +7,8 @@ next_step: "Compare the three pricing scenarios in Table VIII with the accountin
 
 [Local PDF](Nevo%202001%20-%20Market%20Power.pdf) · [JSTOR](https://www.jstor.org/stable/2692234) · [Reading list](README.md)
 
+The observed margin benchmarks fit a model in which cereal manufacturers independently set prices for their own brands.
+
 ## What did the authors want to find out?
 
 Could brand differentiation and ownership of multiple cereal brands explain high price-cost margins?
@@ -17,7 +19,7 @@ Nevo estimates how cereal shoppers substitute across brands using supermarket sc
 
 ## What did they find?
 
-The benchmarks are consistent with manufacturers independently setting prices for their own brand portfolios. Joint profit maximization across the 25 brands predicts substantially higher margins (Table VIII). The benchmarks are approximate, and narrower coordination remains possible.
+Joint profit maximization across the 25 brands predicts substantially higher margins (Table VIII). The benchmarks are approximate, and narrower coordination remains possible.
 
 ## What could I use in my research?
 

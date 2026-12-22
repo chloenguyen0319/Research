@@ -7,6 +7,8 @@ next_step: "Trace the wholesale and shelf-pricing decisions in Figure 1 and the 
 
 [Local PDF](Sudhir%202001%20-%20Manufacturer%20Pricing.pdf) · [JSTOR](https://www.jstor.org/stable/3181611) · [Reading list](README.md)
 
+Accounting for retailer pricing matters. Leaving it out can make manufacturers appear more cooperative.
+
 ## What did the authors want to find out?
 
 How do manufacturers compete on wholesale prices when retailers make their own shelf-pricing decisions?
@@ -17,7 +19,7 @@ Sudhir compares pricing models using yogurt and peanut butter scanner data from 
 
 ## What did they find?
 
-The best-fitting model has manufacturers setting wholesale prices first and the retailer then choosing prices to maximize profit across the category. It also points to tacitly cooperative manufacturer pricing in this setting (Table 4). Retailer decisions across brands can make manufacturers look more cooperative when those decisions are left out of the model.
+The best-fitting model has manufacturers setting wholesale prices first and the retailer then choosing prices to maximize profit across the category. It also points to tacitly cooperative manufacturer pricing in this setting (Table 4).
 
 ## What could I use in my research?
 

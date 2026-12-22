@@ -4,7 +4,7 @@ Use the Monday of the week for the filename. Update the same file throughout the
 
 ## Completed work
 
-- Link to something you actually finished. Leave plans under goals.
+- List completed work briefly. Link to paper reviews where relevant and keep plans under goals.
 
 ## Key insights
 

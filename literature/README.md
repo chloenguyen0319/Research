@@ -1,8 +1,8 @@
 # Reading list
 
-Open the review or local PDF in the last column. The article title links to the published source.
+Use the title for the source and **Review** for the reading notes and local PDF.
 
-| Authors | Article | Journal | In the vault |
+| Authors | Article | Journal or series | Review |
 | --- | --- | --- | --- |
 | Sudhir (2001) | [Structural Analysis of Manufacturer Pricing in the Presence of a Strategic Retailer](https://www.jstor.org/stable/3181611) | *Marketing Science* 20(3), 244–264 | [Review](Sudhir%202001%20-%20Manufacturer%20Pricing.md) |
 | Sudhir (2001) | [Competitive Pricing Behavior in the Auto Market: A Structural Analysis](https://www.jstor.org/stable/193221) | *Marketing Science* 20(1), 42–60 | [Review](Sudhir%202001%20-%20Auto%20Pricing.md) |
@@ -14,3 +14,6 @@ Open the review or local PDF in the last column. The article title links to the 
 | Filippas, Horton & Golden (2019) | [Reputation Inflation](https://doi.org/10.3386/w25857) | *NBER Working Paper* 25857 | [Review](Filippas%20et%20al%202019%20-%20Reputation%20Inflation.md) |
 | Stantcheva (2024) | [Why Do We Dislike Inflation?](https://doi.org/10.1353/eca.2024.a943913) | *Brookings Papers on Economic Activity*, Spring 2024, 1–46 | [Review](Stantcheva%202024%20-%20Why%20Do%20We%20Dislike%20Inflation.md) |
 | Burke & Ozdagli (2021) | [Household Inflation Expectations and Consumer Spending: Evidence from Panel Data](https://doi.org/10.24149/wp2110) | *Federal Reserve Bank of Dallas Working Paper* 2110 | [Review](Burke%20and%20Ozdagli%202021%20-%20Inflation%20Expectations%20and%20Spending.md) |
+| Zhao, Wu & He (2025) | [Posterior price guarantee strategy with randomized pricing in electronic commerce](https://doi.org/10.1016/j.elerap.2025.101511) | *Electronic Commerce Research and Applications* 72, 101511 | [Review](Zhao%20et%20al%202025%20-%20Price%20Guarantees.md) |
+| O’Flaherty (2026) | [A New Reason to Hate Grocery Inflation: Measuring and Interpreting Inflation Heterogeneity](https://doi.org/10.17016/FEDS.2026.001) | *Finance and Economics Discussion Series* 2026-001 | [Review](O%27Flaherty%202026%20-%20Grocery%20Inflation.md) |
+| Candia (2026) | [Inflation Expectations and Household Spending: Different Patterns in Low- and High-Inflation Settings](https://doi.org/10.26509/frbc-wp-202626) | *Federal Reserve Bank of Cleveland Working Paper* 26-26 | [Review](Candia%202026%20-%20Inflation%20Expectations%20and%20Spending.md) |

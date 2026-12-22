@@ -4,9 +4,9 @@
 
 ## Reading tracker
 
-Open a review by name, then choose **Local PDF**. The tracker shows the highest pass either of us completed and one next step per paper.
+Each paper shows the highest pass either of us completed and one follow-up. Open the review to find its **Local PDF**.
 
-[Weekly progress](progress/2026-12-14.md)
+[Weekly progress](progress/2026-12-21.md)
 
 ```base
 filters:
@@ -32,11 +32,11 @@ views:
 
 ## Updating the tracker
 
-Write in the review or send your notes to Codex. To assign a pass, name the paper and the pass number.
+Write in the review or send your notes to Codex. For a new paper, add the PDF to `literature/` and ask for a pass. You can also name a paper and the pass number.
 
 > Organize my notes on [paper title]. I finished [pass]. My notes are [rough thoughts]. I'm still unsure about [question]. Next I want to [action].
 
-> Do Pass 1 for [paper title] and update the review and tracker.
+> Do Pass 1 for the new article.
 
 ## Four reading passes
 

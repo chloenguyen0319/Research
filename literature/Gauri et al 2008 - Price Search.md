@@ -9,9 +9,8 @@ next_step: "Check the savings and profit comparisons in Tables 4 and 6."
 
 ## Pass 1 at a glance
 
-- **Question.** How do households save by shopping across stores or waiting for promotions, and what does that mean for retailer profit?
 - **Takeaway.** The authors estimate that shoppers who searched both ways captured 76% of potential savings. Shoppers who searched only across weeks or only across stores captured similar shares. The retailer saw little loss from extreme cherry-picking in this market.
-- **Possible follow-up.** When cereal gets more expensive, which households switch brands, switch stores, or wait for a sale? [Nevo (2001)](Nevo%202001%20-%20Market%20Power.md) gives a way to estimate which brands are substitutes.
+- **Question.** How do households save by shopping across stores or waiting for promotions, and what does that mean for retailer profit?
 
 ## What did the authors want to find out?
 
@@ -22,6 +21,8 @@ integrated analysis: spatial and temporal
 They matched household surveys to purchases at one grocery chain and checked prices for the same items across two chains and multiple weeks (p. 228). Figure 1 shows the four types of search.
 
 ## What did they find?
+
+**My rough notes**
 
 1. geography and opportunity costs matter
 2. searching and incidents roughly same level on saving potentials
@@ -45,6 +46,8 @@ They matched household surveys to purchases at one grocery chain and checked pri
 **Codex suggestion from our discussion**
 
 The authors discuss all four directions on p. 238. A focused category comparison would ask whether households capture more of the available savings by timing purchases in categories they can stockpile. Studying brand switching would also require knowing which brands households would realistically substitute for one another.
+
+When cereal gets more expensive, which households switch brands, switch stores, or wait for a sale? Nevo gives a way to estimate which brands are substitutes. [Nevo (2001)](Nevo%202001%20-%20Market%20Power.md)
 
 [Weekly progress](../progress/2026-12-14.md)
 

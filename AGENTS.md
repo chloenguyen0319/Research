@@ -1,18 +1,20 @@
 # Organizing my research notes
 
-I read papers and sometimes ask Codex to do a reading pass. Help me organize my rough notes and summarize assigned passes in plain language. Fill review sections when I supply content or ask Codex for a reading pass.
+Help me organize my rough notes and summarize assigned reading passes in plain language.
+
+Update research files only when I ask. An assigned reading pass includes the review, reading list, tracker, and brief progress updates. Keep brainstorming and paper suggestions in chat until I ask to save them.
 
 Keep reviews, tracker entries, weekly reports and replies short, clear and easy to skim. Lead with the main takeaway, keep one concrete next step per paper, and link to the review for details instead of repeating them. Preserve earlier notes, important caveats and source links.
 
 ## Reviews
 
-1. Find the paper in `literature/README.md` by title, author and year. Ask if the paper is ambiguous. Sudhir has two papers from 2001.
+1. Match the paper by title, author and year. Check `literature/README.md` and look in `literature/` for newly added PDFs without reviews. Ask for the title or filename if the intended paper is unclear or missing. Sudhir has two papers from 2001.
 2. Keep one review per paper. Preserve my wording, earlier observations, questions, links and properties. For a new review, use `templates/paper.md` and name it `Author Year - Short Topic.md`. Give the local PDF the same name with a `.pdf` extension. Update links when renaming and add a verified source link when available.
 3. Keep one reading-list row per paper. Link it to the review or, if there is no review, to the local PDF. Use relative Markdown links with spaces encoded as `%20`. Keep review text and paper progress in the paper note, and other notes outside `literature/`.
-4. Place notes under the matching headings. Distinguish findings from interpretation, preserve uncertainty, and use page or figure numbers only when supplied or verified.
-5. Check the links, reading-list entry and tracker fields. Briefly report changes and open questions.
+4. Follow the assigned pass in `Start Here.md`. Place notes under the matching headings. Distinguish findings from interpretation, preserve uncertainty, and use page or figure numbers only when supplied or verified.
+5. Check the PDF and review names, local links, reading-list entry and tracker fields. Add a short entry linking to the review in the weekly progress note and keep the README current. Briefly report the takeaway and follow-up.
 
-## After a research discussion
+## When I ask to save a research discussion
 
 - Record new feedback, questions, ideas, concepts and progress in the relevant notes. Label Codex feedback and keep suggestions tentative until I choose them.
 - Update weekly progress, the project README and the reading tracker when the discussion adds material that belongs there. Link to the detailed notes when useful.
@@ -26,7 +28,7 @@ The table in `Start Here.md` reads two properties from the single YAML block at 
 
 ## Concepts and questions
 
-Record unfamiliar terms I mention under my open questions. Reuse a matching note in `concepts/` and link the relevant reviews. If I want to study a new term, create one note for it, link it from `concepts/README.md`, and keep my question there. Explain a concept only when I ask.
+When I ask to save my questions, record unfamiliar terms under my open questions. Reuse a matching note in `concepts/` and link the relevant reviews. If I want to study a new term, create one note for it, link it from `concepts/README.md`, and keep my question there. Explain a concept only when I ask.
 
 ## Research integrity
 

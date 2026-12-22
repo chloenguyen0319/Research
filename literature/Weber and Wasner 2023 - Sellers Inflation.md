@@ -7,6 +7,8 @@ next_step: "Read the General Mills case (pp. 206–207) and check how the author
 
 [Local PDF](Weber%20and%20Wasner%202023%20-%20Sellers%20Inflation.pdf) · [DOI](https://doi.org/10.4337/roke.2023.02.05) · [Reading list](README.md)
 
+The authors argue that firms are more willing to raise prices after a shared cost shock if they expect rivals to do the same.
+
 ## What did the authors want to find out?
 
 Why were large U.S. firms able to raise prices during the pandemic, and how could those increases spread through the economy?
@@ -17,7 +19,7 @@ They review pricing in concentrated markets and use aggregate data, earnings cal
 
 ## What did they find?
 
-A shared cost shock can make firms more willing to raise prices if they expect rivals to do the same. The authors propose three stages (Figure 3). Upstream shocks push up prices, downstream firms pass on costs or widen margins, and workers try to recover lost purchasing power. The evidence is descriptive, and Figure 6 shows that margins rose for some firms and fell for others.
+The authors propose three stages (Figure 3). Upstream shocks push up prices, downstream firms pass on costs or widen margins, and workers try to recover lost purchasing power. The evidence is descriptive, and Figure 6 shows that margins rose for some firms and fell for others.
 
 ## What could I use in my research?
 

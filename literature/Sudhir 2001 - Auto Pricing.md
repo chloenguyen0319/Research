@@ -7,6 +7,8 @@ next_step: "Compare the pricing estimates and uncertainty across car segments in
 
 [Local PDF](Sudhir%202001%20-%20Auto%20Pricing.pdf) · [JSTOR](https://www.jstor.org/stable/193221) · [Reading list](README.md)
 
+Automakers’ estimated pricing behavior varies by car segment.
+
 ## What did the authors want to find out?
 
 Do automakers compete on price in the same way across different car segments?

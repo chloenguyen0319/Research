@@ -5,6 +5,8 @@ next_step:
 
 # Paper title
 
+Link the local PDF and source, then give the main takeaway in one or two sentences.
+
 ## What did the authors want to find out?
 
 ## How did they study it?
