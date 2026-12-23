@@ -20,7 +20,7 @@ Pass 1 is complete for 13 papers. [Reading tracker](Start%20Here.md) · [Week of
 
 Name weekly slides `YYYY-MM-DD-research-progress.Rmd` using Monday’s date.
 
-Open the [December 21 slides](presentations/2026-12-21-research-progress.Rmd) in RStudio. Edit the text directly, start each new slide with `##`, then save and click **Knit**. RStudio creates the PowerPoint in the same folder. The presentation files stay local.
+Open the [December 21 slides](presentations/2026-12-21-research-progress.Rmd) in RStudio. Edit the text directly, start each new slide with `##`, then save and click **Knit**. RStudio creates the PowerPoint in the same folder. Track both the source and the [generated PowerPoint](presentations/2026-12-21-research-progress.pptx) in Git.
 
 ## Weekly routine
 

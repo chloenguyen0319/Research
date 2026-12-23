@@ -1,0 +1,61 @@
+---
+output:
+  powerpoint_presentation:
+    slide_level: 2
+---
+
+## Inflation expectations and household purchases
+
+Shopping during the 2021–2023 inflation surge
+
+*Research update for the week of December 21, 2026*
+
+## What four studies found
+
+- [Burke and Ozdagli (2021)](https://doi.org/10.24149/wp2110) linked higher expected inflation to more spending on durable goods for some households. Everyday spending changed little.
+- [Candia (2026)](https://doi.org/10.26509/frbc-wp-202626) found that higher inflation expectations made big purchases more likely in 2022 Q3 and less likely in 2018 Q2.
+- [Gauri et al. (2008)](https://www.jstor.org/stable/30164033) found similar savings from comparing stores and waiting for sales.
+- [Stantcheva (2024)](https://doi.org/10.1353/eca.2024.a943913) found that lower-income respondents more often reported buying less or delaying purchases.
+
+## My four initial ideas
+
+When households expect prices to rise, how do they respond?
+
+1. **Purchase type.** Do they treat everyday goods differently from big-ticket items?
+2. **Timing.** Do they buy sooner?
+3. **Price search.** Do they switch brands or stores, or wait for sales?
+4. **Cutbacks.** What do they buy less of, and what do they keep buying?
+
+## How I narrowed the research focus
+
+When households expect prices to rise, some may buy ahead to avoid paying more. Others may buy only what they need, even during a sale.
+
+**Ideas 2 and 4 together.** A shopper can wait for a discount and still buy just one bottle. I want to study how promotions influence both **when** and **how much** households buy.
+
+Later comparisons could explore product categories, brand switching or store switching.
+
+## Working research question
+
+When households expect prices to rise, what determines whether they **buy ahead**, **wait for a better deal**, or **buy only what they need now**?
+
+## What happens when detergent goes on sale?
+
+Suppose a household expects detergent prices to rise.
+
+- It could buy early to avoid a price increase.
+- It could wait for a discount, then buy one bottle or stock up.
+
+Buying just one bottle might reflect concerns about financial stability, a tight budget or plenty of detergent at home. A receipt alone cannot tell us why.
+
+## A possible first test
+
+Compare households with different inflation expectations who face the same detergent promotion.
+
+- Track when and how much each household buys before, during and after the sale.
+- Check whether households that stock up wait longer to buy again.
+
+**Next step.** Check whether we can access the 2021–2023 survey waves used by [Candia (2026)](https://doi.org/10.26509/frbc-wp-202626) and link them to NielsenIQ purchase records and promotions.
+
+## Marketing implications
+
+How might these consumer responses influence retailers’ pricing and promotion strategies?

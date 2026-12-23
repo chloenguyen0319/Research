@@ -1,4 +1,4 @@
-# Only include the project guides and Markdown notes in these folders.
+# Include project guides, Markdown notes and presentation files.
 # This keeps PDFs, datasets, keys, .env files and local folders out of Git.
 *
 !/.gitignore
@@ -18,13 +18,27 @@
 !/meetings/*.md
 !/templates/*.md
 
+# Track presentation sources and exports, excluding Office lock files.
+!/presentations/
+!/presentations/*.Rmd
+!/presentations/*.pptx
+/presentations/~$*
+
 # Keep local article copies out of Git.
 *.[pP][dD][fF]
 
-# Even Markdown can be private. Keep confidential material outside this repo.
+# Notes and presentations can be private. Keep confidential material outside this repo.
 .*
 !/.gitignore
 *.private.md
 private-*.md
 *credentials*.md
 *secrets*.md
+*.private.Rmd
+*.private.pptx
+private-*.Rmd
+private-*.pptx
+*credentials*.Rmd
+*credentials*.pptx
+*secrets*.Rmd
+*secrets*.pptx

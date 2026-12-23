@@ -10,7 +10,7 @@ Use neutral wording for the audience throughout the project. Use headings such a
 
 ## Presentations
 
-Keep each presentation in one standalone `.Rmd` file in `presentations/`. For weekly updates, use Monday’s date in `YYYY-MM-DD-research-progress.Rmd` and give the PowerPoint the same base name. Link the slides from that week’s progress note. Write slides directly in that file using `##` headings and `powerpoint_presentation` with `slide_level: 2`. Edit the existing source and verify that it knits to PowerPoint. Keep the generated `.pptx` local.
+Keep each presentation in one standalone `.Rmd` file in `presentations/`. For weekly updates, use Monday’s date in `YYYY-MM-DD-research-progress.Rmd` and give the PowerPoint the same base name. Link the slides from that week’s progress note. Write slides directly in that file using `##` headings and `powerpoint_presentation` with `slide_level: 2`. Edit the existing source and verify that it knits to PowerPoint. Track both the `.Rmd` and its generated `.pptx` in Git. Keep temporary files local.
 
 ## Reviews
 
