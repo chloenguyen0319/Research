@@ -7,7 +7,7 @@
 1. What changed since the last discussion?
 2. What question or obstacle needs attention?
 
-## Professor feedback
+## Feedback
 
 Record only feedback actually given and suitable to share. Keep confidential details outside this repository.
 

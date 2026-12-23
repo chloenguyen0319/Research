@@ -15,7 +15,7 @@ Use the Monday of the week for the filename. Update the same file throughout the
 
 - What is still uncertain or blocking the next step?
 
-## Questions for my professor
+## Questions for discussion
 
 - What decision would be most helpful this week?
 

@@ -6,6 +6,12 @@ Update research files only when I ask. An assigned reading pass includes the rev
 
 Keep reviews, tracker entries, weekly reports and replies short, clear and easy to skim. Lead with the main takeaway, keep one concrete next step per paper, and link to the review for details instead of repeating them. Preserve earlier notes, important caveats and source links.
 
+Use neutral wording for the audience throughout the project. Use headings such as “Questions for discussion” and “Feedback” without naming anyone’s role.
+
+## Presentations
+
+Keep each presentation in one standalone `.Rmd` file in `presentations/`. For weekly updates, use Monday’s date in `YYYY-MM-DD-research-progress.Rmd` and give the PowerPoint the same base name. Link the slides from that week’s progress note. Write slides directly in that file using `##` headings and `powerpoint_presentation` with `slide_level: 2`. Edit the existing source and verify that it knits to PowerPoint. Keep the generated `.pptx` local.
+
 ## Reviews
 
 1. Match the paper by title, author and year. Check `literature/README.md` and look in `literature/` for newly added PDFs without reviews. Ask for the title or filename if the intended paper is unclear or missing. Sudhir has two papers from 2001.
